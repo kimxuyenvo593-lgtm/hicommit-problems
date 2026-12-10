@@ -5,6 +5,6 @@ int main(){
   scanf ("%lf", &d);
   if (d ≤ 1) 
     tien = d * 15000
-     printf ("%lld\n" , tien);
+     printf ("%lld\n",(long long)tien);
   return 0;
 }
