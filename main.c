@@ -12,7 +12,15 @@ int main() {
     else{
       if (y % 400 == 0 || (y % 4 == 0 && y % 100 != 0)) maxDay = 29;
       else
-        maxDay == 28;
+        maxDay = 28; 
+    } 
+    if (d >= 1 && d <= maxDay) 
+      printf("VALID\n");
+    else
+      printf("INVALID\n"); 
+  }
+  return 0;
+}
 
 
 
