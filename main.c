@@ -5,7 +5,7 @@ int main() {
   int s = 1;
   scanf("%d", &n);
   for ( i = 1; i <= n; i++){
-    S = S * i;
+    s = s * i;
   }
   printf("%d\n", s);
   return 0;
