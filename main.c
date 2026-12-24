@@ -1,24 +1,26 @@
 #include <stdio.h>
 
 int main() { 
-  int n, i;
+  int n, i
+  int t;
   scanf("%d", &n);
-  if(n <= 1) {
+  if(n < 2) {
     printf("NO");
   }
   else {
-    i = 2;
-    while(i<n){
-      if(n % i == 0){
+    t=0;
+    for (i=2;i<n,i++);{
+      if(n % i == 0
+        t=1;
         break;
       }
       i++;
     }
   }
-  if ( i == 0){
+  if ( t == 0){
     printf("YES");
   }
-  else{
+  else if(t==1){
     printf("NO");
   }
   return 0;
