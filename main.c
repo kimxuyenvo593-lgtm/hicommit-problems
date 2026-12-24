@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() { 
-  int n, ;
+  int n, i;
   int t;
   scanf("%d", &n);
   if(n < 2) {
