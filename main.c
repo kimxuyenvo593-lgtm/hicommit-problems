@@ -2,7 +2,7 @@
 
 int main() { 
   int a, b , x;
-  scanf("%d",&a,&b);
+  scanf("%d%d",&a,&b);
   while(b!=0){
     x=a%b;
     a=b;
