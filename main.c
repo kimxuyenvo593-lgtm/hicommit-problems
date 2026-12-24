@@ -3,9 +3,9 @@
 int main() {
   int n, x;
   int duong=0, am=0, khong=0;
-  int i=1;
+  int i=0;
   scanf("%d", &n);
-  for(i=1;i<=n;i++){
+  for(i=0;i<n;i++){
     scanf("%d",&x);
     if(x>0){
       duong++;
