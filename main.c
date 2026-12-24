@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() { 
-  int n, i
+  int n, ;
   int t;
   scanf("%d", &n);
   if(n < 2) {
@@ -9,15 +9,16 @@ int main() {
   }
   else {
     t=0;
-    for (i=2;i<n,i++);{
-      if(n % i == 0
+    for (i=2;i<n;i++)
+    {
+      if(n % i == 0)
+      {
         t=1;
         break;
       }
-      i++;
     }
-  }
-  if ( t == 0){
+  } 
+    if ( t == 0){
     printf("YES");
   }
   else if(t==1){
