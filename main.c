@@ -6,7 +6,7 @@ int main() {
   int i=1;
   scanf("%d", &n);
   for(i=1;i<=n;i++){
-    scanf("%d",&n);
+    scanf("%d",&x);
     if(x>0){
       duong++;
     }
