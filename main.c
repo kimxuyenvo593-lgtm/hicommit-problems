@@ -3,6 +3,7 @@
 int main() {
   int n, x;
   int duong=0, am=0, khong=0;
+  int i=1;
   scanf("%d", &n);
   for(i=1;i<=n;i++){
     scanf("%d",&n);
