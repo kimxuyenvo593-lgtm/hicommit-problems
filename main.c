@@ -1,11 +1,16 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
+// tang gia tri so nguyen
+ int increase(int x, int k)
+{
+  return x + k;
+}
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  int x, k;
+  // nhap hai so nguyen
+  scanf("%d %d", &x, &k);
+    // goi hamvaf lua ket qua
+  int ketqua = increase(x, k);
+  // tra ket qua
+  printf("%d",ketqua);
+  return 0;
 }
