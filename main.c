@@ -11,6 +11,6 @@ int main() {
     // goi hamvaf lua ket qua
   int ketqua = increase(x, k);
   // tra ket qua
-  printf("%d",ketqua);
+  printf("%d %d", x, ketqua);
   return 0;
 }
